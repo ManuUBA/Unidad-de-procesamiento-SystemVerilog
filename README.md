@@ -29,7 +29,7 @@ El proyecto está organizado en seis ejercicios que abordan distintos componente
 
 ```text
 TP-Sistemas-I/
-└── Trabajo Práctico 1 ALU, banco de registros y unidad de control/
+└── ALU, banco de registros y unidad de control/
     ├── README.md
     ├── Makefile
     ├── enunciado.pdf
@@ -61,7 +61,7 @@ Opcionalmente, se puede instalar Surfer para visualizar las formas de onda gener
 Desde la carpeta del ejercicio correspondiente:
 
 ```bash
-cd "Trabajo Práctico 1 ALU, banco de registros y unidad de control/ejercicios/ej1"
+cd "ALU, banco de registros y unidad de control/ejercicios/ej1"
 
 make sim
 ```
